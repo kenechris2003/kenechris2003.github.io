@@ -6,12 +6,6 @@ lang: en
 timezone: UTC
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
-exclude:
-	- Gemfile
-	- Gemfile.lock
-	- README.md
-	- node_modules
-	- vendor
 plugins: []
 show_excerpts: true
 future: false
